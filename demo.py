@@ -123,3 +123,6 @@ class TestLitemall:
 
     def test_add_items1(self):
         pass
+
+    def test_add_items2(self):
+        pass
