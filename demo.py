@@ -120,3 +120,6 @@ class TestLitemall:
 
     def test_add_items(self):
         pass
+
+    def test_add_items1(self):
+        pass
